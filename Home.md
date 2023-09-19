@@ -2,7 +2,7 @@ Welcome to the COSA wiki!
 
 COSA is a research project to explore the viability of performing security compliance in a DevOps lifecycle when many activities cannot easily be automated.
 
-#Control Compliance - a short review
+Risk-based Control Compliance - a short review
 
 There is a historical tendency in DevOps to think only of the automatable path and to strive for 100% automation.  But what if you cannot? COSA acknowledges that not every control can be fully automated but that making consistent and measurable progress towards 100% compliance is a worthy goal.
 
